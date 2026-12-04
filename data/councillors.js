@@ -1,6 +1,6 @@
 // GENERATED from councillors.json by scripts/refresh.mjs — do not edit by hand.
 window.COUNCILLOR_DATA = {
-  "generated": "2026-11-03",
+  "generated": "2026-12-04",
   "attribution": "Contains Irish Public Sector Data (Dublin City Council; Dún Laoghaire–Rathdown County Council) licensed under a Creative Commons Attribution 4.0 International (CC BY 4.0) licence.",
   "councils": [
     {
@@ -29,7 +29,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "North Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Declan Flanagan",
@@ -48,7 +48,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "North Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Jesslyn Henry",
@@ -67,7 +67,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "North Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "John Lyons",
@@ -86,7 +86,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "North Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Edel Moran",
@@ -104,7 +104,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "North Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Aishling Silke",
@@ -118,7 +118,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "North Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             }
           ]
         },
@@ -143,7 +143,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "South Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Daithí Doolan",
@@ -161,7 +161,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "South Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Vincent Jackson",
@@ -181,7 +181,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "South Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Hazel de Nortúin",
@@ -205,7 +205,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "South Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Philip Sutcliffe",
@@ -221,7 +221,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "South Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             }
           ]
         },
@@ -243,7 +243,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "Noth West Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Anthony Connaghan",
@@ -261,7 +261,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "Noth West Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Keith Connolly",
@@ -278,7 +278,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "Noth West Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Leslie Kane",
@@ -295,7 +295,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "Noth West Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Gavin Pepper",
@@ -311,7 +311,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "Noth West Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Conor Reddy",
@@ -333,7 +333,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "Noth West Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             }
           ]
         },
@@ -357,7 +357,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Séamas McGrattan",
@@ -378,7 +378,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Cat O'Driscoll",
@@ -421,7 +421,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Cieran Perry",
@@ -441,7 +441,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Gayle Ralph",
@@ -462,7 +462,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "John Stephens",
@@ -482,7 +482,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             }
           ]
         },
@@ -507,7 +507,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "North Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Donna Cooney",
@@ -534,7 +534,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "North Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Alison Field",
@@ -554,7 +554,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "North Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Deirdre Heney",
@@ -579,7 +579,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "North Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Clodagh Ní Mhuirí",
@@ -603,7 +603,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "North Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Karl Stanley",
@@ -650,7 +650,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "North Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Micheál MacDonncha",
@@ -672,7 +672,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "North Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Aoibheann Mahon",
@@ -691,7 +691,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "North Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Paddy Monahan",
@@ -707,7 +707,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "North Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Supriya Singh",
@@ -726,7 +726,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "North Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             }
           ]
         },
@@ -751,7 +751,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "South East Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Fiona Connelly",
@@ -775,7 +775,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "South East Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Pat Dunne",
@@ -791,7 +791,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "South East Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Patrick Kinsella",
@@ -809,7 +809,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "South East Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Carolyn Moore",
@@ -831,7 +831,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "South East Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Punam Rane",
@@ -850,7 +850,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "South East Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             }
           ]
         },
@@ -874,7 +874,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Christy Burke",
@@ -891,7 +891,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Janet Horner",
@@ -911,7 +911,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Ray McAdam",
@@ -932,7 +932,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Ellen O'Doherty",
@@ -969,7 +969,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Malachy Steenson",
@@ -986,7 +986,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             }
           ]
         },
@@ -1009,7 +1009,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "South East Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Hazel Chu",
@@ -1028,7 +1028,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "South East Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "David Coffey",
@@ -1045,7 +1045,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "South East Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Rory Hogan",
@@ -1063,7 +1063,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "South East Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Dermot Lacey",
@@ -1084,7 +1084,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "South East Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             }
           ]
         },
@@ -1106,7 +1106,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "South East Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Danny Byrne",
@@ -1125,7 +1125,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "South East Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Cian Farrell",
@@ -1143,7 +1143,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "South East Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Mannix Flynn",
@@ -1162,7 +1162,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "South East Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Kourtney Kenny",
@@ -1180,7 +1180,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "South East Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             }
           ]
         },
@@ -1206,7 +1206,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "South Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Lesley Byrne",
@@ -1227,7 +1227,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "South Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Ciaran Ó Meachair",
@@ -1248,7 +1248,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "South Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Darragh Moriarty",
@@ -1268,7 +1268,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "South Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             },
             {
               "name": "Michael Pidgeon",
@@ -1285,7 +1285,7 @@ window.COUNCILLOR_DATA = {
               ],
               "area_committee": "South Central Area Committee",
               "source": "councilmeetings.dublincity.ie member index + Councillor Details DCC dataset (CC-BY 4.0)",
-              "retrieved": "2026-11-03"
+              "retrieved": "2026-12-04"
             }
           ]
         }
